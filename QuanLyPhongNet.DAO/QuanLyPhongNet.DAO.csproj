@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+  <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>QuanLyPhongNet.DAO</RootNamespace>
+    <AssemblyName>QuanLyPhongNet.DAO</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.8" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\QuanLyPhongNet.Common\QuanLyPhongNet.Common.csproj" />
+    <ProjectReference Include="..\QuanLyPhongNet.DTO\QuanLyPhongNet.DTO.csproj" />
+  </ItemGroup>
+  <!-- ...existing code... -->
+</Project>

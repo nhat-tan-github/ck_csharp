@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+  <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>QuanLyPhongNet.BUS</RootNamespace>
+    <AssemblyName>QuanLyPhongNet.BUS</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\QuanLyPhongNet.DAO\QuanLyPhongNet.DAO.csproj" />
+    <ProjectReference Include="..\QuanLyPhongNet.DTO\QuanLyPhongNet.DTO.csproj" />
+  </ItemGroup>
+  <!-- ...existing code... -->
+  <!-- ...existing code... -->
+</Project>

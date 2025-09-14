@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.8" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\QuanLyPhongNet.DTO\QuanLyPhongNet.DTO.csproj" />
+  </ItemGroup>
+  <PropertyGroup>
+  <TargetFramework>net9.0</TargetFramework>
+    <RootNamespace>QuanLyPhongNet.Common</RootNamespace>
+    <AssemblyName>QuanLyPhongNet.Common</AssemblyName>
+  </PropertyGroup>
+  <!-- ...existing code... -->
+</Project>

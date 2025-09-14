@@ -1,0 +1,12 @@
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\bin\Debug\net9.0\QuanLyPhongNet.DTO.deps.json
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\bin\Debug\net9.0\QuanLyPhongNet.DTO.dll
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\bin\Debug\net9.0\QuanLyPhongNet.DTO.pdb
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\QuanLyPhongNet.DTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\QuanLyPhongNet.DTO.AssemblyInfoInputs.cache
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\QuanLyPhongNet.DTO.AssemblyInfo.cs
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\QuanLyPhongNet.DTO.csproj.CoreCompileInputs.cache
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\QuanLyPhongNet.DTO.dll
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\refint\QuanLyPhongNet.DTO.dll
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\QuanLyPhongNet.DTO.pdb
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\ref\QuanLyPhongNet.DTO.dll
+D:\QuanLyPhongNet - Server\QuanLyPhongNet.DTO\obj\Debug\net9.0\QuanLyPhongNet.DTO.sourcelink.json

@@ -1,0 +1,71 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+  <TargetFramework>net9.0-windows</TargetFramework>
+    <RootNamespace>QuanLyPhongNet</RootNamespace>
+    <AssemblyName>QuanLyPhongNet</AssemblyName>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\QuanLyPhongNet.BUS\QuanLyPhongNet.BUS.csproj" />
+    <ProjectReference Include="..\QuanLyPhongNet.Common\QuanLyPhongNet.Common.csproj" />
+    <ProjectReference Include="..\QuanLyPhongNet.DTO\QuanLyPhongNet.DTO.csproj" />
+  </ItemGroup>
+  <!-- ...existing code... -->
+  <!-- ...existing code... -->
+  <ItemGroup>
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\wsecedit_dll_05_13.png" />
+    <None Include="Resources\sa_three.jpg" />
+    <None Include="Resources\User group.png" />
+    <None Include="Resources\doimk.png" />
+    <None Include="Resources\Key.png" />
+    <None Include="Resources\dangnhap.jpg" />
+    <None Include="Resources\dangnhap1.jpg" />
+    <None Include="Resources\disc_256.png" />
+    <None Include="Resources\uc_shikamaru-mj_hardware.png" />
+    <None Include="Resources\nhanvien.png" />
+    <None Include="Resources\doimk1.png" />
+    <None Include="Resources\systemcpl_dll_01_14.png" />
+    <None Include="Resources\google-sites-icon-large.png" />
+    <None Include="Resources\google-sites-icon-large1.png" />
+    <None Include="Resources\Home.jpg" />
+    <None Include="Resources\trangchu.png" />
+    <None Include="Resources\vector_285_14-01-512.png" />
+    <None Include="Resources\Add.png" />
+    <None Include="Resources\Delete.png" />
+    <None Include="Resources\Sync.png" />
+    <None Include="Resources\Delete1.png" />
+    <None Include="Resources\add-file.png" />
+    <None Include="Resources\View.png" />
+    <None Include="Resources\add1.png" />
+    <None Include="Resources\1392495957.png" />
+    <None Include="Resources\delete-button-png-27.png" />
+    <None Include="Resources\Calendar.png" />
+    <None Include="Resources\Calendar1.png" />
+    <None Include="Resources\search_b.png" />
+    <None Include="Resources\add11.png" />
+    <None Include="Resources\13924959571.png" />
+    <None Include="Resources\delete-button-png-271.png" />
+    <None Include="Resources\icon-seta1.png" />
+    <None Include="Resources\app_type_catalog_512px_GREY.png" />
+    <None Include="Resources\fast-food-icon-11.png" />
+    <None Include="Resources\28-5121.png" />
+    <None Include="Resources\20151011833201.jpg" />
+    <None Include="Resources\app_type_catalog_512px_GREY1.png" />
+    <None Include="Resources\máy tính.png" />
+    <None Include="Resources\512_icon.png" />
+    <None Include="Resources\blog.jpg" />
+    <None Include="Resources\order-icon-21627 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.8" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="9.0.0" />
+  </ItemGroup>
+  <!-- ...existing code... -->
+</Project>
